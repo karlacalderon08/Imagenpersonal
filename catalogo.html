@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Catálogo</title>
+
+<style>
+body { margin:0; font-family:'Segoe UI'; background:#f7f7f7; }
+
+header {
+  background:white;
+  text-align:center;
+  padding:20px;
+}
+
+h1 { color:#c06c78; }
+
+.container { padding:20px; }
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:15px;
+}
+
+.item {
+  background:white;
+  padding:10px;
+  border-radius:15px;
+  text-align:center;
+}
+
+.item img {
+  width:100%;
+  border-radius:10px;
+}
+
+.btn {
+  display:block;
+  text-align:center;
+  margin-top:20px;
+  color:#c06c78;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1 id="titulo"></h1>
+</header>
+
+<div class="container">
+  <div class="grid" id="catalogo"></div>
+  <a href="reservas.html" class="btn">← Volver</a>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const servicio = params.get("servicio");
+
+const titulo = document.getElementById("titulo");
+const catalogo = document.getElementById("catalogo");
+
+let items = [];
+
+if(servicio === "makeup"){
+  titulo.innerText="Make-up";
+  items=["makeup2.jpeg","makeup5.jpeg","makeup6.jpeg"];
+}
+
+if(servicio === "nails"){
+  titulo.innerText="Nails";
+  items=["nails1.jpeg","nails2.jpeg","nails3.jpeg"];
+}
+
+if(servicio === "hair"){
+  titulo.innerText="Hair";
+  items=["hair1.jpeg","hair2.jpeg","hair3.jpeg"];
+}
+
+if(servicio === "shoes"){
+  titulo.innerText="Shoes";
+  items=["shoes1.jpeg","shoes2.jpeg","shoes3.jpeg"];
+}
+
+if(servicio === "clothes"){
+  titulo.innerText="Clothes";
+  items=["clothes1.jpeg","clothes2.jpeg","clothes3.jpeg"];
+}
+
+items.forEach(img=>{
+  catalogo.innerHTML += `
+    <div class="item">
+      <img src="${img}">
+      <p>${servicio}</p>
+    </div>
+  `;
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Karly Makeover Studios</title>
+
+<style>
+body { margin:0; font-family:'Segoe UI'; background:#f7f7f7; }
+header { background:white; text-align:center; padding:2px; }
+header img { width:320px; }
+
+.hero { text-align:center; padding:50px 20px; }
+.hero h1 { font-weight:300; }
+
+.btn {
+  background:#c06c78;
+  color:white;
+  padding:12px 30px;
+  border-radius:30px;
+  text-decoration:none;
+  display:inline-block;
+}
+
+.servicios {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  padding:40px;
+}
+
+.card {
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+.card h3 { color:#c06c78; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.jpeg">
+</header>
+
+<section class="hero">
+  <h1>✨ Agenda tu cita y luce increíble ✨</h1>
+  <a href="reservas.html" class="btn">Agendar ahora</a>
+</section>
+
+<section class="servicios">
+  <div class="card"><h3>💄💋Make-up💄💋</h3> <a href="catalogo.html?servicio=makeup" class="btn">Ver</a></div>
+  <div class="card"><h3>💅🏻Nails💅🏻</h3> <a href="catalogo.html?servicio=nails" class="btn">Ver</a></div>
+  <div class="card"><h3>💇‍♀️Hair💇‍♀️</h3> <a href="catalogo.html?servicio=hair" class="btn">Ver</a></div>
+  <div class="card"><h3>👠👢Shoes👠👢</h3> <a href="catalogo.html?servicio=shoes" class="btn">Ver</a></div>
+<div class="card"><h3>👗Clothes👗</h3> <a href="catalogo.html?servicio=clothes" class="btn">Ver</a></div
+</section>
+
+</body>
+</html>
